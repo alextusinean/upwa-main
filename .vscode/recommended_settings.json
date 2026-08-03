@@ -1,0 +1,7 @@
+{
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "js/ts.tsserver.experimental.enableProjectDiagnostics": true,
+  "eslint.lintTask.enable": true,
+  "editor.tabSize": 2,
+  "editor.fontSize": 12
+}

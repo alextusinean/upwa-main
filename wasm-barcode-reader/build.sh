@@ -1,0 +1,1 @@
+emcc reader.c -O3 -flto -sWASM -sSINGLE_FILE -sALLOW_MEMORY_GROWTH -sMODULARIZE -sEXPORT_ES6 -s EXPORT_NAME=WASMBarcodeReader -s EXPORTED_RUNTIME_METHODS='["UTF8ToString", "HEAP8", "HEAPU8", "HEAP32"]' --js-library library.js -Izbar/include zbar/libzbar.a -o ../src/components/BarcodeScanner/wasm-barcode-reader.js

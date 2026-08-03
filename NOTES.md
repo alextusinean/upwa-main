@@ -1,0 +1,3 @@
+- use prettier
+- sentry error catching
+- order sharing and transfer

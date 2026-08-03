@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="8192"
+   height="8192"
+   viewBox="0 0 2167.4666 2167.4666"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="upwa.svg"
+   inkscape:export-filename="upwaplain48x48.png"
+   inkscape:export-xdpi="1"
+   inkscape:export-ydpi="1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showguides="false"
+     inkscape:zoom="0.042426407"
+     inkscape:cx="-2639.8653"
+     inkscape:cy="4537.2685"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <circle
+       style="fill:#232323;fill-opacity:1;stroke-width:0.264583"
+       id="path1"
+       cx="1083.7333"
+       cy="1083.7333"
+       r="1083.7333" />
+    <text
+       xml:space="preserve"
+       style="font-weight:600;font-size:711.53px;line-height:1;font-family:'Proxima Nova';-inkscape-font-specification:'Proxima Nova Semi-Bold';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke-width:3.70588"
+       x="950.91083"
+       y="1437.0842"
+       id="text1"
+       transform="scale(1.1194338,0.89330875)"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:711.53px;font-family:consolas;-inkscape-font-specification:consolas;fill:#ffffff;stroke-width:3.70588;fill-opacity:1"
+         x="950.91083"
+         y="1437.0842">U WA</tspan></text>
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       d="m 584.69147,786.517 c -12.53108,0 -22.68898,10.71986 -22.68898,23.94427 0,13.22443 10.1579,23.94425 22.68898,23.94425 h 27.66233 l 85.78183,359.16398 c -22.68874,0 -45.37772,18.5854 -45.37772,47.8884 0,26.4488 20.31577,47.8885 45.37772,47.8885 25.06219,0 45.3777,-21.4397 45.3777,-47.8885 0,-8.3947 -1.36579,-16.4546 -3.87304,-23.9443 h 98.50151 c -2.50727,7.4897 -3.87305,15.5496 -3.87305,23.9443 0,26.4488 20.3155,47.8885 45.37771,47.8885 25.06195,0 45.37777,-21.4397 45.37777,-47.8885 0,-26.4488 -20.31582,-47.8884 -45.37777,-47.8884 H 743.51333 l -16.3177,-71.8329 h 220.51732 c 46.83411,0 74.91585,-31.2256 90.49855,-65.7054 15.2286,-33.6944 20.529,-73.9638 22.3778,-103.25236 2.5731,-40.79151 -29.3751,-70.48479 -64.75137,-70.48479 H 670.4733 L 656.37678,822.79018 C 651.32625,801.47261 633.17741,786.517 612.3538,786.517 Z m 363.02148,287.3311 H 715.85101 L 681.81792,930.18257 h 314.02001 c 12.54937,0 20.08397,9.73814 19.47397,19.41405 -1.7244,27.32995 -6.5527,60.36348 -18.05597,85.81858 -11.14884,24.6673 -26.39815,38.4329 -49.54298,38.4329 z m -68.06649,179.582 c -6.26453,0 -11.34462,-5.3613 -11.34462,-11.9722 0,-6.611 5.08009,-11.9721 11.34462,-11.9721 6.26427,0 11.34436,5.3611 11.34436,11.9721 0,6.6109 -5.08009,11.9722 -11.34436,11.9722 z m -192.8552,-11.9722 c 0,6.6109 5.08009,11.9722 11.34437,11.9722 6.26452,0 11.34435,-5.3613 11.34435,-11.9722 0,-6.611 -5.07983,-11.9721 -11.34435,-11.9721 -6.26428,0 -11.34437,5.3611 -11.34437,11.9721 z"
+       fill="#0f0f0f"
+       id="path1-8"
+       style="fill:#ffffff;stroke-width:23.3081" />
+  </g>
+</svg>
